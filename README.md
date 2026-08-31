@@ -12,7 +12,8 @@ continues to be maintained on the SCOOT 2.0 page, with source data in the
 
 ## Disclosure
 
-This is an independent reference, **not an official ISCA publication**. It was researched and
-compiled by an AI assistant (Claude) at the request of an ISCA board member.
+This is an independent reference — **not an official ISCA publication, and not verified by any
+human**. It was researched and compiled by an AI agent (Claude Fable 5), casually prompted by
+Hung-yi Lee to see what AI agents can do.
 
 Corrections welcome — please open an issue on the scoot repository.
